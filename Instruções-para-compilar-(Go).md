@@ -26,3 +26,5 @@ Exemplo
 ## Já está!
 
 Deves ter agora um novo ficheiro binário compilado para o teu sistema operativo e arquitetura!
+
+Ver página da Wiki ["Executar um ficheiro binário (compilado)"](https://github.com/a21989/escolher-numero/wiki/Executar-um-ficheiro-bin%C3%A1rio-(compilado)) para obter ajuda na execução de programas de linha de comandos compilados.
