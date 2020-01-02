@@ -1,6 +1,6 @@
 Esta página ensina a executar programas de linha de comandos previamente compilados em diversos sistemas operativos.
 
-Para os executar é necessário inserir os seguintes comandos numa janela de terminal no caminho em que se encontra o ficheiro binário.
+Para os executar é necessário **inserir os seguintes comandos numa janela de terminal no caminho em que se encontra o ficheiro binário.**
 
 Ver página da Wiki ["Instruções para compilar (Go)"](https://github.com/a21989/escolher-numero/wiki/Instru%C3%A7%C3%B5es-para-compilar-(Go)) para obter ajuda na compilação de software escrito em Go.
 
